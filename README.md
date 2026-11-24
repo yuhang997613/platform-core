@@ -1,6 +1,9 @@
 # Weave Core — Integrated Runtime & Platform Services
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/yuhang997613/weave-core/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/weave-core/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> Part of the **WeaveSummer** research portfolio — [all repositories](https://github.com/yuhang997613?tab=repositories).
+
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 
 The **specification-and-services slice** of the WeaveSummer compute-fabric
