@@ -1,0 +1,248 @@
+{
+ "repo": "weave-core",
+ "source": "WeaveSummer monorepo",
+ "source_commit": "a68ec4a0ce57ee1e455592095faafa563aa9da41",
+ "extracted": "2026-11-24T16:51:27+0800",
+ "file_count": 34,
+ "total_bytes": 594814,
+ "files": [
+  {
+   "path": "perf_monitor.py",
+   "source_path": "perf_monitor.py",
+   "size": 17617,
+   "source_sha256": "306dc720e01f12b0caac25c3d3428dae4adacf384b26abe7d6ee8b0a9876aa8f",
+   "sha256": "306dc720e01f12b0caac25c3d3428dae4adacf384b26abe7d6ee8b0a9876aa8f"
+  },
+  {
+   "path": "weave_cache.py",
+   "source_path": "weave_cache.py",
+   "size": 6345,
+   "source_sha256": "ff97319401136a77677d569ee60f8ec80345f67cb57a4b1506d45626f4528d01",
+   "sha256": "ff97319401136a77677d569ee60f8ec80345f67cb57a4b1506d45626f4528d01"
+  },
+  {
+   "path": "weave_chip_adapter.py",
+   "source_path": "weave_chip_adapter.py",
+   "size": 31384,
+   "source_sha256": "bf5c8ed441c3fbb358c780fa63d7b2d43dd8d5113341bfb5e612096a8ab158da",
+   "sha256": "bf5c8ed441c3fbb358c780fa63d7b2d43dd8d5113341bfb5e612096a8ab158da"
+  },
+  {
+   "path": "weave_codec.py",
+   "source_path": "weave_codec.py",
+   "size": 5129,
+   "source_sha256": "9e4f6ad62686c449f6da014ee4535682cd9976886e4fee1026a297dab693881c",
+   "sha256": "9e4f6ad62686c449f6da014ee4535682cd9976886e4fee1026a297dab693881c"
+  },
+  {
+   "path": "weave_compat.py",
+   "source_path": "weave_compat.py",
+   "size": 4283,
+   "source_sha256": "e1ae9188d314fb2cdbe4e1d50198e44db5df88b609b9901824e9f2e44bf06230",
+   "sha256": "e1ae9188d314fb2cdbe4e1d50198e44db5df88b609b9901824e9f2e44bf06230"
+  },
+  {
+   "path": "weave_compiler.py",
+   "source_path": "weave_compiler.py",
+   "size": 25166,
+   "source_sha256": "086119dc814e34a6a492e181dd250772245e1f6c727101a10791ed6f2219902e",
+   "sha256": "086119dc814e34a6a492e181dd250772245e1f6c727101a10791ed6f2219902e"
+  },
+  {
+   "path": "weave_config.py",
+   "source_path": "weave_config.py",
+   "size": 5846,
+   "source_sha256": "30ab1b62191869fa2b7106f1160b4b6799675dda64050ebdbc6f1f5746699342",
+   "sha256": "30ab1b62191869fa2b7106f1160b4b6799675dda64050ebdbc6f1f5746699342"
+  },
+  {
+   "path": "weave_db.py",
+   "source_path": "weave_db.py",
+   "size": 21224,
+   "source_sha256": "864a42950d0d936acb7bf3d3ead2ca1ab7c620062251e62369b11ee710180374",
+   "sha256": "864a42950d0d936acb7bf3d3ead2ca1ab7c620062251e62369b11ee710180374"
+  },
+  {
+   "path": "weave_detect.py",
+   "source_path": "weave_detect.py",
+   "size": 105749,
+   "source_sha256": "4445729c2f213f4782c042056597ca6d574766f1398b83c9db1ea01ba28b72d6",
+   "sha256": "4445729c2f213f4782c042056597ca6d574766f1398b83c9db1ea01ba28b72d6"
+  },
+  {
+   "path": "weave_display.py",
+   "source_path": "weave_display.py",
+   "size": 4903,
+   "source_sha256": "4a98274deb0b5a9024621cd60f217c112f73ec175678c65c5fb3e6f31af3d386",
+   "sha256": "4a98274deb0b5a9024621cd60f217c112f73ec175678c65c5fb3e6f31af3d386"
+  },
+  {
+   "path": "weave_energy.py",
+   "source_path": "weave_energy.py",
+   "size": 31193,
+   "source_sha256": "0bbcb6ed69f8b63e3eaadf225eaccbebd30b341a21fed91825843fdc4466fa14",
+   "sha256": "0bbcb6ed69f8b63e3eaadf225eaccbebd30b341a21fed91825843fdc4466fa14"
+  },
+  {
+   "path": "weave_energy_plot.py",
+   "source_path": "weave_energy_plot.py",
+   "size": 14400,
+   "source_sha256": "18036305575884e9949b5b5d8ce4ddff0415db96ee2501d6056060dce3351a62",
+   "sha256": "18036305575884e9949b5b5d8ce4ddff0415db96ee2501d6056060dce3351a62"
+  },
+  {
+   "path": "weave_energy_report.json",
+   "source_path": "weave_energy_report.json",
+   "size": 43623,
+   "source_sha256": "324807c890dbb4d0fbfb5324f54033e61993492030c7bfeaf48a230146fff161",
+   "sha256": "324807c890dbb4d0fbfb5324f54033e61993492030c7bfeaf48a230146fff161"
+  },
+  {
+   "path": "weave_event.py",
+   "source_path": "weave_event.py",
+   "size": 6211,
+   "source_sha256": "2918bfc9c1299de8371c81617810444cae3a8844ad643d4b18a255d936948b5a",
+   "sha256": "2918bfc9c1299de8371c81617810444cae3a8844ad643d4b18a255d936948b5a"
+  },
+  {
+   "path": "weave_fabric.py",
+   "source_path": "weave_fabric.py",
+   "size": 43581,
+   "source_sha256": "15d225f41925e382238c1c358db65f119ce7e2541939f20f923e07fee433a5f7",
+   "sha256": "15d225f41925e382238c1c358db65f119ce7e2541939f20f923e07fee433a5f7"
+  },
+  {
+   "path": "weave_fs.py",
+   "source_path": "weave_fs.py",
+   "size": 18155,
+   "source_sha256": "fb774f563596b64e7b211b8006198f0b24fef6cd397a855ffea87ec13c967f0b",
+   "sha256": "fb774f563596b64e7b211b8006198f0b24fef6cd397a855ffea87ec13c967f0b"
+  },
+  {
+   "path": "weave_i18n.py",
+   "source_path": "weave_i18n.py",
+   "size": 5691,
+   "source_sha256": "b5826a5d6d803db391731212abf19166bae4db1ddcd74ebdd7b30cf7ddbc8598",
+   "sha256": "b5826a5d6d803db391731212abf19166bae4db1ddcd74ebdd7b30cf7ddbc8598"
+  },
+  {
+   "path": "weave_memory.py",
+   "source_path": "weave_memory.py",
+   "size": 21618,
+   "source_sha256": "22f645f8bfa71452f49a73a4b66d0652acc1b562c8f7ef8dfe8f8b7f90cb4720",
+   "sha256": "22f645f8bfa71452f49a73a4b66d0652acc1b562c8f7ef8dfe8f8b7f90cb4720"
+  },
+  {
+   "path": "weave_net.py",
+   "source_path": "weave_net.py",
+   "size": 3619,
+   "source_sha256": "5267c6959bd01d5745cda163df3b9d995978851e1f90a8ac8a499f2aa6206a05",
+   "sha256": "5267c6959bd01d5745cda163df3b9d995978851e1f90a8ac8a499f2aa6206a05"
+  },
+  {
+   "path": "weave_observability.py",
+   "source_path": "weave_observability.py",
+   "size": 16594,
+   "source_sha256": "b18e8eaaed17a99728117339c463718bd17b5c8010191cb65a602c86e9c4f979",
+   "sha256": "b18e8eaaed17a99728117339c463718bd17b5c8010191cb65a602c86e9c4f979"
+  },
+  {
+   "path": "weave_plugin.py",
+   "source_path": "weave_plugin.py",
+   "size": 6992,
+   "source_sha256": "3b5e321489ce76a6bb4827d664d6a5077a45522571a2262da51c5cae6dd5e837",
+   "sha256": "3b5e321489ce76a6bb4827d664d6a5077a45522571a2262da51c5cae6dd5e837"
+  },
+  {
+   "path": "weave_proto.py",
+   "source_path": "weave_proto.py",
+   "size": 4898,
+   "source_sha256": "ab85760a8acc4dadddc4aa0571996d2bc0aa6141affff72f0c10ae1c169cc23d",
+   "sha256": "ab85760a8acc4dadddc4aa0571996d2bc0aa6141affff72f0c10ae1c169cc23d"
+  },
+  {
+   "path": "weave_queue.py",
+   "source_path": "weave_queue.py",
+   "size": 6047,
+   "source_sha256": "7e07dc727179b0197cd34d1a9d84febd97565f5bc9a04e40578dbb893afc7d3d",
+   "sha256": "7e07dc727179b0197cd34d1a9d84febd97565f5bc9a04e40578dbb893afc7d3d"
+  },
+  {
+   "path": "weave_scheduler.py",
+   "source_path": "weave_scheduler.py",
+   "size": 15469,
+   "source_sha256": "9b667bfc302ab763a5090cb8a282b5961ebdbae79a845db9dfba0a50531e8eed",
+   "sha256": "9b667bfc302ab763a5090cb8a282b5961ebdbae79a845db9dfba0a50531e8eed"
+  },
+  {
+   "path": "weave_search.py",
+   "source_path": "weave_search.py",
+   "size": 12848,
+   "source_sha256": "7cbe989345443f606cfa1736e61aa2f95c5e303ad1eee90ec615d33024f260f2",
+   "sha256": "7cbe989345443f606cfa1736e61aa2f95c5e303ad1eee90ec615d33024f260f2"
+  },
+  {
+   "path": "weave_security.py",
+   "source_path": "weave_security.py",
+   "size": 15980,
+   "source_sha256": "24eea302223b313b3ea513c8abf7604d952d892aaf6c5f1949830041d2a29b9d",
+   "sha256": "24eea302223b313b3ea513c8abf7604d952d892aaf6c5f1949830041d2a29b9d"
+  },
+  {
+   "path": "weave_spec.json",
+   "source_path": "weave_spec.json",
+   "size": 9528,
+   "source_sha256": "ce357e45367d3539c39f79d498b2fb71cdbd0067307312461f2c62c82101978e",
+   "sha256": "ce357e45367d3539c39f79d498b2fb71cdbd0067307312461f2c62c82101978e"
+  },
+  {
+   "path": "weave_spec.py",
+   "source_path": "weave_spec.py",
+   "size": 45273,
+   "source_sha256": "ba8e8abfa270f61dfe42c62a0f73e2d27eb6aa529b54667c6bb46175860ddf6b",
+   "sha256": "ba8e8abfa270f61dfe42c62a0f73e2d27eb6aa529b54667c6bb46175860ddf6b"
+  },
+  {
+   "path": "weave_stream.py",
+   "source_path": "weave_stream.py",
+   "size": 6046,
+   "source_sha256": "281a5c59fbf86173f5a2010aa50a6843b435b384f9e67e08d145685dd0b38b4c",
+   "sha256": "281a5c59fbf86173f5a2010aa50a6843b435b384f9e67e08d145685dd0b38b4c"
+  },
+  {
+   "path": "weave_workflow.py",
+   "source_path": "weave_workflow.py",
+   "size": 7394,
+   "source_sha256": "ca2a6695a08767bb5a1bac73ca97bc92db780549429e3f51950462dff9cbf887",
+   "sha256": "ca2a6695a08767bb5a1bac73ca97bc92db780549429e3f51950462dff9cbf887"
+  },
+  {
+   "path": "examples/flock_demo.py",
+   "source_path": "examples/flock_demo.py",
+   "size": 4599,
+   "source_sha256": "36ad65d2241634ad8c543c220843b44925e9da529823534a9363774120850305",
+   "sha256": "36ad65d2241634ad8c543c220843b44925e9da529823534a9363774120850305"
+  },
+  {
+   "path": "examples/weaving_8_subsystem.py",
+   "source_path": "examples/weaving_8_subsystem.py",
+   "size": 11454,
+   "source_sha256": "8f076f0a587dce9d72341f8025d227d4d3f8767f21e8823de08bd5ac9e52c7fe",
+   "sha256": "8f076f0a587dce9d72341f8025d227d4d3f8767f21e8823de08bd5ac9e52c7fe"
+  },
+  {
+   "path": "examples/weaving_e2e.py",
+   "source_path": "examples/weaving_e2e.py",
+   "size": 15955,
+   "source_sha256": "e4336d39725981679cc92764509f2bb1cef7e74091ba834b51b259bc878c8986",
+   "sha256": "e4336d39725981679cc92764509f2bb1cef7e74091ba834b51b259bc878c8986"
+  },
+  {
+   "path": "examples/__init__.py",
+   "source_path": "examples/__init__.py",
+   "size": 0,
+   "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ]
+}

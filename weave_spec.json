@@ -1,0 +1,428 @@
+{
+  "version": "1.0.0",
+  "codename": "WeaveSummer",
+  "process": "SMIC 22FDX + STT-MRAM",
+  "qis_version": "v3.0",
+  "instructions": {
+    "0x00": {
+      "mnemonic": "QQ",
+      "family": "QOP",
+      "latency_cycles": 3,
+      "description": "量子四元运算",
+      "ops_per_inst": 8,
+      "energy_fj": 480
+    },
+    "0x04": {
+      "mnemonic": "QFT",
+      "family": "QOP",
+      "latency_cycles": 8,
+      "description": "量子傅里叶变换",
+      "ops_per_inst": 8,
+      "energy_fj": 2400
+    },
+    "0x08": {
+      "mnemonic": "QWT",
+      "family": "QOP",
+      "latency_cycles": 6,
+      "description": "量子小波变换",
+      "ops_per_inst": 8,
+      "energy_fj": 1800
+    },
+    "0x0C": {
+      "mnemonic": "QENT",
+      "family": "QOP",
+      "latency_cycles": 2,
+      "description": "量子纠缠门",
+      "ops_per_inst": 4,
+      "energy_fj": 300
+    },
+    "0x10": {
+      "mnemonic": "WCONV",
+      "family": "WOP",
+      "latency_cycles": 4,
+      "description": "波场卷积",
+      "ops_per_inst": 4,
+      "energy_fj": 600
+    },
+    "0x14": {
+      "mnemonic": "WATT",
+      "family": "WOP",
+      "latency_cycles": 8,
+      "description": "波场自注意力",
+      "ops_per_inst": 16,
+      "energy_fj": 2400
+    },
+    "0x18": {
+      "mnemonic": "WPOOL",
+      "family": "WOP",
+      "latency_cycles": 3,
+      "description": "波场池化",
+      "ops_per_inst": 2,
+      "energy_fj": 500
+    },
+    "0x1C": {
+      "mnemonic": "WNORM",
+      "family": "WOP",
+      "latency_cycles": 2,
+      "description": "波场归一化",
+      "ops_per_inst": 2,
+      "energy_fj": 400
+    },
+    "0x20": {
+      "mnemonic": "MSP",
+      "family": "MOP",
+      "latency_cycles": 5,
+      "description": "MoE熵分片",
+      "ops_per_inst": 1,
+      "energy_fj": 1200
+    },
+    "0x24": {
+      "mnemonic": "MRT",
+      "family": "MOP",
+      "latency_cycles": 4,
+      "description": "MoE路由",
+      "ops_per_inst": 8,
+      "energy_fj": 1500
+    },
+    "0x28": {
+      "mnemonic": "MAC",
+      "family": "MOP",
+      "latency_cycles": 12,
+      "description": "矩阵乘加",
+      "ops_per_inst": 32,
+      "energy_fj": 2800
+    },
+    "0x2C": {
+      "mnemonic": "MMA",
+      "family": "MOP",
+      "latency_cycles": 16,
+      "description": "复数矩阵乘累",
+      "ops_per_inst": 64,
+      "energy_fj": 4800
+    },
+    "0x30": {
+      "mnemonic": "TTC",
+      "family": "TOP",
+      "latency_cycles": 4,
+      "description": "经典熵隧穿",
+      "ops_per_inst": 8,
+      "energy_fj": 1500
+    },
+    "0x34": {
+      "mnemonic": "TTM",
+      "family": "TOP",
+      "latency_cycles": 6,
+      "description": "磁畴隧穿",
+      "ops_per_inst": 8,
+      "energy_fj": 1800
+    },
+    "0x38": {
+      "mnemonic": "TTQ",
+      "family": "TOP",
+      "latency_cycles": 8,
+      "description": "量子隧穿",
+      "ops_per_inst": 8,
+      "energy_fj": 2400
+    },
+    "0x40": {
+      "mnemonic": "POP_POE",
+      "family": "POP",
+      "latency_cycles": 3,
+      "description": "光电激发",
+      "ops_per_inst": 2,
+      "energy_fj": 280
+    },
+    "0x44": {
+      "mnemonic": "POP_PTR",
+      "family": "POP",
+      "latency_cycles": 2,
+      "description": "光热读取",
+      "ops_per_inst": 2,
+      "energy_fj": 300
+    },
+    "0x48": {
+      "mnemonic": "POP_PQC",
+      "family": "POP",
+      "latency_cycles": 4,
+      "description": "光-电-量纠缠",
+      "ops_per_inst": 4,
+      "energy_fj": 700
+    },
+    "0x50": {
+      "mnemonic": "EMQ_RABI",
+      "family": "EMQ",
+      "latency_cycles": 5,
+      "description": "Rabi振荡旋转",
+      "ops_per_inst": 4,
+      "energy_fj": 900
+    },
+    "0x54": {
+      "mnemonic": "EMQ_CPMG",
+      "family": "EMQ",
+      "latency_cycles": 6,
+      "description": "动力学解耦",
+      "ops_per_inst": 4,
+      "energy_fj": 1200
+    },
+    "0x60": {
+      "mnemonic": "BEQ",
+      "family": "BRH",
+      "latency_cycles": 1,
+      "description": "等于分支",
+      "ops_per_inst": 1,
+      "energy_fj": 120
+    },
+    "0x64": {
+      "mnemonic": "BNE",
+      "family": "BRH",
+      "latency_cycles": 1,
+      "description": "不等分支",
+      "ops_per_inst": 1,
+      "energy_fj": 120
+    },
+    "0x68": {
+      "mnemonic": "JMP",
+      "family": "BRH",
+      "latency_cycles": 1,
+      "description": "无条件跳转",
+      "ops_per_inst": 1,
+      "energy_fj": 80
+    },
+    "0x6C": {
+      "mnemonic": "JAL",
+      "family": "BRH",
+      "latency_cycles": 1,
+      "description": "跳转链接",
+      "ops_per_inst": 1,
+      "energy_fj": 150
+    },
+    "0x70": {
+      "mnemonic": "LD",
+      "family": "LSU",
+      "latency_cycles": 2,
+      "description": "加载eMRAM",
+      "ops_per_inst": 1,
+      "energy_fj": 200
+    },
+    "0x74": {
+      "mnemonic": "ST",
+      "family": "LSU",
+      "latency_cycles": 1,
+      "description": "存储eMRAM",
+      "ops_per_inst": 1,
+      "energy_fj": 250
+    },
+    "0xF0": {
+      "mnemonic": "BARRIER",
+      "family": "SYS",
+      "latency_cycles": 1,
+      "description": "多核屏障",
+      "ops_per_inst": 1,
+      "energy_fj": 100
+    },
+    "0xF1": {
+      "mnemonic": "NOP",
+      "family": "SYS",
+      "latency_cycles": 1,
+      "description": "空操作",
+      "ops_per_inst": 0,
+      "energy_fj": 30
+    },
+    "0xFF": {
+      "mnemonic": "HLT",
+      "family": "SYS",
+      "latency_cycles": 1,
+      "description": "停机(电源门控)",
+      "ops_per_inst": 0,
+      "energy_fj": 30
+    }
+  },
+  "domains": {
+    "QUANTUM": {
+      "fsm_steps": 12,
+      "alu_width": 8,
+      "emram_banks": 1,
+      "power_budget_mw": 80,
+      "default_pcus": 13
+    },
+    "RENDER": {
+      "fsm_steps": 12,
+      "alu_width": 64,
+      "emram_banks": 4,
+      "power_budget_mw": 250,
+      "default_pcus": 23
+    },
+    "COMPUTE": {
+      "fsm_steps": 12,
+      "alu_width": 32,
+      "emram_banks": 2,
+      "power_budget_mw": 150,
+      "default_pcus": 76
+    },
+    "NETWORK": {
+      "fsm_steps": 6,
+      "alu_width": 16,
+      "emram_banks": 1,
+      "power_budget_mw": 60,
+      "default_pcus": 64
+    },
+    "STORAGE": {
+      "fsm_steps": 6,
+      "alu_width": 16,
+      "emram_banks": 4,
+      "power_budget_mw": 100,
+      "default_pcus": 24
+    },
+    "TRANSLATE": {
+      "fsm_steps": 12,
+      "alu_width": 32,
+      "emram_banks": 2,
+      "power_budget_mw": 120,
+      "default_pcus": 32
+    },
+    "SYSTEM": {
+      "fsm_steps": 3,
+      "alu_width": 8,
+      "emram_banks": 1,
+      "power_budget_mw": 40,
+      "default_pcus": 24
+    }
+  },
+  "scales": {
+    "TILE_2X2": {
+      "x": 2,
+      "y": 2,
+      "pcus": 4,
+      "power_mw": 2.0,
+      "peak_tops": 0.032
+    },
+    "CLUSTER_4X4": {
+      "x": 4,
+      "y": 4,
+      "pcus": 16,
+      "power_mw": 8.0,
+      "peak_tops": 0.128
+    },
+    "ISLAND_8X8": {
+      "x": 8,
+      "y": 8,
+      "pcus": 64,
+      "power_mw": 32.0,
+      "peak_tops": 0.512
+    },
+    "FABRIC_16X16": {
+      "x": 16,
+      "y": 16,
+      "pcus": 256,
+      "power_mw": 128.0,
+      "peak_tops": 2.048
+    },
+    "SUPERFABRIC_32X32": {
+      "x": 32,
+      "y": 32,
+      "pcus": 1024,
+      "power_mw": 512.0,
+      "peak_tops": 8.192
+    },
+    "WAFER_64X64": {
+      "x": 64,
+      "y": 64,
+      "pcus": 4096,
+      "power_mw": 2048.0,
+      "peak_tops": 32.768
+    },
+    "ZEUS_256X256": {
+      "x": 256,
+      "y": 256,
+      "pcus": 65536,
+      "power_mw": 32768.0,
+      "peak_tops": 524.288
+    }
+  },
+  "experts": {
+    "0": {
+      "type": "WATT_ATTENTION",
+      "domain": "RENDER",
+      "min_pcus": 4,
+      "typical_pcus": 16,
+      "max_pcus": 64
+    },
+    "1": {
+      "type": "WAVE_GRU",
+      "domain": "COMPUTE",
+      "min_pcus": 1,
+      "typical_pcus": 4,
+      "max_pcus": 16
+    },
+    "2": {
+      "type": "SSM_STATE_SPACE",
+      "domain": "COMPUTE",
+      "min_pcus": 2,
+      "typical_pcus": 8,
+      "max_pcus": 32
+    },
+    "3": {
+      "type": "MOE_GATE",
+      "domain": "SYSTEM",
+      "min_pcus": 1,
+      "typical_pcus": 1,
+      "max_pcus": 2
+    },
+    "4": {
+      "type": "QUANTUM_PREP",
+      "domain": "QUANTUM",
+      "min_pcus": 2,
+      "typical_pcus": 4,
+      "max_pcus": 16
+    },
+    "5": {
+      "type": "WAVE_CONV",
+      "domain": "RENDER",
+      "min_pcus": 2,
+      "typical_pcus": 8,
+      "max_pcus": 32
+    },
+    "6": {
+      "type": "MATRIX_MMA",
+      "domain": "RENDER",
+      "min_pcus": 4,
+      "typical_pcus": 16,
+      "max_pcus": 64
+    },
+    "7": {
+      "type": "TUNNEL_ENTROPY",
+      "domain": "QUANTUM",
+      "min_pcus": 1,
+      "typical_pcus": 4,
+      "max_pcus": 8
+    }
+  },
+  "noc": {
+    "ports": 5,
+    "vcs": 2,
+    "flit_bits": 16,
+    "routing": "XY_DOR",
+    "credit_init": 8
+  },
+  "moe_router": {
+    "num_experts": 8,
+    "gate_dim": 32,
+    "top_k": 2,
+    "mrt_latency": 3
+  },
+  "memory": {
+    "l0_kb": 64,
+    "l1_mb_per_cluster": 1.0,
+    "l2_mb_global": 16,
+    "addr_bits": 48,
+    "mram_read_ns": 2.0,
+    "mram_write_ns": 3.0
+  },
+  "pcu": {
+    "voltage": 0.75,
+    "freq_mhz": 1000,
+    "power_mw": 0.5,
+    "area_um2": 31520,
+    "pipeline_stages": 5
+  }
+}
