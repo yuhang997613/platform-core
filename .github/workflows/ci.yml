@@ -1,7 +1,10 @@
 name: ci
+
 on: [push, pull_request]
+
 jobs:
-  verify:
+  self-check:
+    name: verify (hash + compile + links)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -10,3 +13,89 @@ jobs:
           python-version: "3.13"
       - name: Repository self-check
         run: python verify.py
+
+  import-matrix:
+    name: import matrix
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Import every dependency-free module
+        run: |
+          python - <<'PY'
+          import importlib
+          import sys
+
+          MODULES = [
+              # platform core (numpy-backed modules are exercised separately)
+              "weave_spec", "weave_fabric", "weave_stack", "weave_energy",
+              # service kernels
+              "weave_cache", "weave_codec", "weave_compat", "weave_compiler",
+              "weave_config", "weave_db", "weave_event", "weave_fs", "weave_i18n",
+              "weave_memory", "weave_net", "weave_observability", "weave_plugin",
+              "weave_proto", "weave_queue", "weave_scheduler", "weave_search",
+              "weave_security", "weave_stream", "weave_workflow",
+          ]
+
+          failed = []
+          for name in MODULES:
+              try:
+                  importlib.import_module(name)
+              except Exception as exc:  # noqa: BLE001 - report every failure
+                  failed.append((name, f"{type(exc).__name__}: {exc}"))
+
+          print(f"imported {len(MODULES) - len(failed)}/{len(MODULES)} modules")
+          for name, err in failed:
+              print(f"  FAIL {name}: {err}")
+          sys.exit(1 if failed else 0)
+          PY
+      - name: Import numpy-backed modules when numpy is available
+        run: |
+          python - <<'PY'
+          import importlib
+          import importlib.util
+          import sys
+
+          GATED = ["weave_detect", "weave_chip_adapter"]
+          if importlib.util.find_spec("numpy") is None:
+              print("numpy not installed - skipping: " + ", ".join(GATED))
+              sys.exit(0)
+
+          failed = []
+          for name in GATED:
+              try:
+                  importlib.import_module(name)
+              except Exception as exc:  # noqa: BLE001
+                  failed.append((name, f"{type(exc).__name__}: {exc}"))
+
+          print(f"imported {len(GATED) - len(failed)}/{len(GATED)} numpy-backed modules")
+          for name, err in failed:
+              print(f"  FAIL {name}: {err}")
+          sys.exit(1 if failed else 0)
+          PY
+
+  smoke:
+    name: offline demos
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run the demos that are known to exit 0
+        run: |
+          set -e
+          for module in weave_spec weave_fabric weave_cache weave_config weave_event \
+                        weave_queue weave_workflow weave_stream weave_codec weave_plugin; do
+            echo "::group::$module"
+            python "${module}.py"
+            echo "::endgroup::"
+          done
+      # Deliberately excluded from every gate:
+      #   weave_proto.py        crashes in its own demo (index error; see docs/REVIEW.md F1)
+      #   weave_energy.py       rewrites the tracked weave_energy_report.json (REVIEW F14)
+      #   weave_net.py          performs real UDP/TCP/HTTP I/O (no network in CI)
+      #   examples/, tools/weave_hub.py, ws.cmd
+      #                         depend on monorepo packages absent from this repository
