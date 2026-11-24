@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weave-core"
+version = "1.0.0"
+description = "WeaveSummer specification-and-services slice: QIS spec, PCU/MoE fabric model, and platform services"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Weave Summer" }]
+keywords = ["weave", "pcu", "noc", "moe", "qis", "accelerator", "simulation"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering",
+  "Operating System :: OS Independent",
+]
+# The 28 modules are standard-library only at import time; optional extras below
+# cover the two modules that need numpy/matplotlib and the crypto fast path.
+dependencies = []
+
+[project.optional-dependencies]
+model = ["numpy>=1.20"]
+plots = ["numpy>=1.20", "matplotlib>=3.4"]
+crypto = ["cryptography>=3.4"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Documentation = "docs/ARCHITECTURE.md"
+Review = "docs/REVIEW.md"
+
+# Flat layout on purpose: the repository root is the import root, and the
+# modules are consumed as bare top-level names by weave-os/weave_hub.py.
+[tool.setuptools]
+py-modules = [
+  "perf_monitor",
+  "weave_cache",
+  "weave_chip_adapter",
+  "weave_codec",
+  "weave_compat",
+  "weave_compiler",
+  "weave_config",
+  "weave_db",
+  "weave_detect",
+  "weave_display",
+  "weave_energy",
+  "weave_energy_plot",
+  "weave_event",
+  "weave_fabric",
+  "weave_fs",
+  "weave_i18n",
+  "weave_memory",
+  "weave_net",
+  "weave_observability",
+  "weave_plugin",
+  "weave_proto",
+  "weave_queue",
+  "weave_scheduler",
+  "weave_search",
+  "weave_security",
+  "weave_spec",
+  "weave_stream",
+  "weave_workflow",
+]
+
+[tool.pytest.ini_options]
+# This table also pins pytest's rootdir to the repository: without a config file
+# pytest walks up into the workspace root, which contains a broken .dsh_tmp
+# junction and aborts before collection (see docs/REVIEW.md, environment note).
+testpaths = ["examples"]
+pythonpath = ["."]

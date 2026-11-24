@@ -10,5 +10,13 @@ jobs:
           python-version: "3.11"
       - name: Compile every Python file
         run: python -m compileall -q .
-      - name: Repository self-check
+      - name: Repository self-check (provenance + links)
         run: python verify.py
+      - name: Import every module
+        run: make imports
+      # Behavioural gate. Not blocking yet: weave_proto and weave_display have
+      # known one-line demo bugs (docs/REVIEW.md F2). Flip continue-on-error to
+      # false once they are fixed.
+      - name: Run module self-demos
+        continue-on-error: true
+        run: make smoke

@@ -74,7 +74,7 @@
    "source_path": "weave_display.py",
    "size": 4903,
    "source_sha256": "4a98274deb0b5a9024621cd60f217c112f73ec175678c65c5fb3e6f31af3d386",
-   "sha256": "4a98274deb0b5a9024621cd60f217c112f73ec175678c65c5fb3e6f31af3d386"
+   "sha256": "6110be3a0845a8e80b8929fee0fd1243870f2fd3104ebc52664ff28e37a3feb5"
   },
   {
    "path": "weave_energy.py",
@@ -95,7 +95,7 @@
    "source_path": "weave_energy_report.json",
    "size": 43623,
    "source_sha256": "324807c890dbb4d0fbfb5324f54033e61993492030c7bfeaf48a230146fff161",
-   "sha256": "324807c890dbb4d0fbfb5324f54033e61993492030c7bfeaf48a230146fff161"
+   "sha256": "77d3b9f33c6c1b14de6f4608d6c5ee3f956fd9450a619e40c1db2dfea35411f6"
   },
   {
    "path": "weave_event.py",
@@ -193,7 +193,7 @@
    "source_path": "weave_spec.json",
    "size": 9528,
    "source_sha256": "ce357e45367d3539c39f79d498b2fb71cdbd0067307312461f2c62c82101978e",
-   "sha256": "ce357e45367d3539c39f79d498b2fb71cdbd0067307312461f2c62c82101978e"
+   "sha256": "18cce7715ed5fbec558320430f9956bfb9c6f0ce16ca8784670e940bb9e32ddb"
   },
   {
    "path": "weave_spec.py",
