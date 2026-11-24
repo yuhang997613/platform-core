@@ -1,5 +1,9 @@
 # Platform Runtime & Services
 
+[![CI](https://github.com/yuhang997613/platform-core/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/platform-core/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> One repository, one subproject — part of a [29-repository research portfolio](https://github.com/yuhang997613?tab=repositories).
+
 The runtime half of WeaveSummer: one **single source of truth** (`weave_spec.py`), one
 **simulated heterogeneous fabric** (`weave_fabric.py`), one **stack orchestrator**
 (`weave_stack.py`), and twenty **service kernels** — cache, config, event bus, plugin,
