@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/yuhang997613/platform-core/actions/workflows/ci.yml/badge.svg)](https://github.com/yuhang997613/platform-core/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> One repository, one subproject — part of a [29-repository research portfolio](https://github.com/yuhang997613?tab=repositories).
+> One repository, one subproject — part of a [open research portfolio](https://github.com/yuhang997613/research-portfolio).
 
 The runtime half of WeaveSummer: one **single source of truth** (`weave_spec.py`), one
 **simulated heterogeneous fabric** (`weave_fabric.py`), one **stack orchestrator**
